@@ -1,211 +1,142 @@
-# 👋 Hi, I'm K. Reshmitha
+# Hi there, I'm K. Reshmitha 👋
 
-### 🎓 AI & Data Science Student | 🤖 Deep Learning Enthusiast | 📊 Data Science Learner
+### Aspiring Data Analyst | AI & Data Science Student | Machine Learning Enthusiast
 
-Welcome to my GitHub profile! I'm an Artificial Intelligence and Data Science student passionate about building practical projects using Python, Machine Learning, Deep Learning, Computer Vision, Data Analytics, and Web Technologies.
+I'm a B.Tech Artificial Intelligence and Data Science student passionate about transforming data into meaningful insights and building practical technology solutions.
 
-I enjoy learning new technologies, solving real-world problems, and turning ideas into working applications.
+I enjoy working with Python, exploring datasets, developing interactive dashboards, and experimenting with machine learning and deep learning applications. I'm continuously strengthening my analytical and technical skills through hands-on projects and real-world learning experiences.
 
----
-
-## 🚀 About Me
-
-- 🎓 B.Tech student in Artificial Intelligence & Data Science
-- 🐍 Passionate about Python
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🧠 Building Deep Learning and Computer Vision projects
-- 📊 Interested in Data Science and Data Analytics
-- 🌐 Learning Full Stack Development
-- 💻 Building practical projects for my portfolio
-- 📚 Continuously improving my technical skills
-- 🎯 Goal: Become a skilled AI & Data Science professional
+- 🎓 **Education:** B.Tech – Artificial Intelligence and Data Science
+- 🏫 **College:** Prathyusha Engineering College
+- 💼 **Internship:** Data Science Intern at Thiranex
+- 📊 **Career Interest:** Data Analytics and Business Intelligence
+- 🤖 **Technical Interests:** Machine Learning, Deep Learning and Computer Vision
+- 🌱 **Currently Learning:** Advanced SQL, Data Visualization and Applied AI
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 👩‍💻 Programming Languages
+**Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🤖 AI & Machine Learning
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-- Machine Learning
-- Deep Learning
-- Convolutional Neural Networks
-- Computer Vision
-- Image Classification
-- Data Preprocessing
-- Model Evaluation
-- Exploratory Data Analysis
-
-### 📊 Data Science & Analytics
+**Data Analytics & Visualization**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-- Data Cleaning
-- Data Visualization
-- Exploratory Data Analysis
-- Statistical Analysis
-- Predictive Modeling
-- Microsoft Excel
+**AI, Machine Learning & Deep Learning**
 
-### 🌐 Web Development
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Web Development & Tools**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### 🗄️ Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### 🔧 Tools
-
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### ♻️ Waste Classification using Deep Learning
+### 📊 Data Analytics & Business Intelligence
 
-A CNN-based Deep Learning application that classifies waste images into Organic and Recyclable categories.
+| Project | Description | Technologies |
+|---|---|---|
+| [PhonePe Pulse Analytics](https://github.com/kukatireshmitha986-create/PhonePe-Pulse-Analytics) | Analyzing digital payment transactions and user data across states, districts and time periods, with Power BI reporting. | Python, Pandas, Power BI |
+| [FinSightAI](https://github.com/kukatireshmitha986-create/FinSightAI) | A personal finance analytics project focused on tracking financial activity and understanding spending patterns. | Python, Streamlit |
+| [EDA Project](https://github.com/kukatireshmitha986-create/EDA_Project) | Exploratory data analysis project involving data exploration, statistical insights and visualizations. | Python, Pandas, NumPy, Visualization |
+| [Stock Project](https://github.com/kukatireshmitha986-create/Stock_Project) | Stock market analysis and visualization using financial data and interactive charts. | Python, Streamlit, Pandas |
 
-**Technologies:** Python, TensorFlow, Keras, CNN, Computer Vision, Streamlit
+### 🤖 Artificial Intelligence & Deep Learning
 
-**Test Accuracy:** 89.53%
+| Project | Description | Technologies |
+|---|---|---|
+| [Waste Classification using Deep Learning](https://github.com/kukatireshmitha986-create/Waste-Classification-DL) | Deep learning-based image classification to distinguish organic and recyclable waste. Reported test accuracy: 89.53%. | Python, TensorFlow, Keras, CNN |
 
-🔗 [View Project](https://github.com/kukatireshmitha986-create/Waste-Classification-DL)
+### 💻 Web Development & Application Projects
 
----
-
-### 💰 FinSight AI – Personal Finance Advisor
-
-A personal finance management and analytics application with transaction tracking, expense analysis, budget planning, goals, alerts, and prediction features.
-
-**Technologies:** Python, Streamlit, SQLite, Pandas, Plotly, Scikit-learn
-
-🔗 [View Project](https://github.com/kukatireshmitha986-create/FinSightAI)
-
----
-
-### 💧 Water Intake Tracker
-
-A web application for tracking daily water consumption, goals, progress, reminders, and daily streaks.
-
-**Technologies:** HTML, CSS, JavaScript, Node.js, Express, JSON Server
+| Project | Description | Technologies |
+|---|---|---|
+| [NGO Management System](https://github.com/kukatireshmitha986-create/NGO-Management-System) | A web-based application developed to support NGO-related management activities. | HTML, CSS, JavaScript, Node.js, Express, MongoDB |
+| [Water Intake Tracker](https://github.com/kukatireshmitha986-create/Water-Intake-Tracker) | A web application for tracking daily water consumption. | HTML, CSS, JavaScript, Node.js, Express, JSON Server |
 
 ---
 
-### 🤝 NGO Management System
+## 💼 Internship Experience
 
-A full-stack web application designed to manage NGO operations including donations, volunteers, beneficiaries, events, and user authentication.
+**Data Science Intern – Thiranex**
 
-**Technologies:** HTML, CSS, JavaScript, Node.js, Express, MongoDB, Mongoose
-
-🔗 [View Project](https://github.com/kukatireshmitha986-create/NGO-Management-System)
-
----
-
-### ❤️ Heart Disease Prediction
-
-A Machine Learning project that compares multiple classification algorithms for predicting heart disease.
-
-**Models Used:**
-- Logistic Regression
-- Decision Tree
-- Random Forest
-
-**Best Accuracy:** 88.52%
-
-**Technologies:** Python, Pandas, Scikit-learn, Matplotlib
+- Worked on practical data science and analytics projects.
+- Gained hands-on experience in data preprocessing, exploratory data analysis and visualization.
+- Applied Python and machine learning concepts to project-based tasks.
+- Strengthened problem-solving and analytical thinking through practical implementation.
 
 ---
 
-## 🧠 Currently Learning
+## 🎯 Current Learning Goals
 
-- 🤖 Advanced Deep Learning
-- 👁️ Computer Vision
-- 🧠 Transfer Learning
-- 📊 Advanced Data Analytics
-- ✨ Generative AI
-- 🚀 AI Application Deployment
-- ☁️ Cloud Technologies
+- Strengthening SQL and database querying skills.
+- Improving Excel and Power BI dashboard development.
+- Building practical data analytics and business intelligence projects.
+- Exploring machine learning and deep learning applications.
+- Improving project documentation and deployment skills.
 
 ---
 
-## 🎯 2026 Goals
+## 📈 GitHub Statistics
 
-- ✅ Build multiple Deep Learning projects
-- ✅ Strengthen Machine Learning fundamentals
-- 🚀 Learn Transfer Learning
-- 🚀 Learn advanced Computer Vision
-- 🚀 Explore Generative AI
-- 🚀 Improve Data Analytics skills
-- 🚀 Build production-ready AI applications
-- 🚀 Deploy projects online
-- 🚀 Contribute to Open Source
-- 🚀 Build a strong AI & Data Science portfolio
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kukatireshmitha986-create&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kukatireshmitha986-create&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kukatireshmitha986-create&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 🤝 Let's Connect
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kukatireshmitha986-create&show_icons=true&theme=tokyonight&hide_border=true)
+I'm always interested in connecting with fellow developers, data enthusiasts, recruiters and technology professionals.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kukatireshmitha986-create&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=kukatireshmitha986-create&theme=tokyonight&hide_border=true)
-
----
-
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=kukatireshmitha986-create&theme=tokyonight&no-frame=true&margin-w=10)
+<p align="left">
+  <a href="https://linkedin.com/in/kukati-reshmitha-724686335">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:kukatireshmitha986@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/kukatireshmitha986-create">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-## 📫 Connect With Me
+<p align="center">
+  <b>“Turning data into insights and ideas into impactful solutions.”</b>
+</p>
 
-### 🐙 GitHub
-
-[Visit my GitHub Profile](https://github.com/kukatireshmitha986-create)
-
-### 💼 LinkedIn
-
-[Connect with me on LinkedIn](https://www.linkedin.com/)
-
----
-
-## 💡 Developer Quote
-
-> "Build. Learn. Improve. Repeat."
-
----
-
-## ⭐ Thanks for Visiting My Profile!
-
-Thanks for visiting my GitHub profile.
-
-Feel free to explore my repositories and projects.
-
-### Let's build something impactful with AI 🚀🤖
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+</p>
